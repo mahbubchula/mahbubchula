@@ -210,7 +210,7 @@ Free, self-paced learning resources for students and early-career researchers.
 My work spans transportation safety, travel behaviour, intelligent mobility, sustainable transport, simulation, explainable AI, extended reality and large language models for transportation. The complete and current record is on [Google Scholar](https://scholar.google.com/citations?user=PGwRExQAAAAJ&hl=en).
 
 <!-- PUBLICATION-VENUES:START -->
-<p align="center"><b>Published in 17 journals</b></p>
+<p align="center"><b>Published in 19 journals</b></p>
 <p align="center">
 <a href="https://scholar.google.com/citations?user=PGwRExQAAAAJ&hl=en"><i>Results in Engineering</i></a> &nbsp;·&nbsp;
 <a href="https://scholar.google.com/citations?user=PGwRExQAAAAJ&hl=en"><i>Archives of Computational Methods in Engineering</i></a> &nbsp;·&nbsp;
@@ -227,14 +227,13 @@ My work spans transportation safety, travel behaviour, intelligent mobility, sus
 <a href="https://scholar.google.com/citations?user=PGwRExQAAAAJ&hl=en"><i>International Journal of Integrated Engineering</i></a> &nbsp;·&nbsp;
 <a href="https://scholar.google.com/citations?user=PGwRExQAAAAJ&hl=en"><i>Journal of Public Transportation</i></a> &nbsp;·&nbsp;
 <a href="https://scholar.google.com/citations?user=PGwRExQAAAAJ&hl=en"><i>Journal of Transformative Technologies and Sustainable Development</i></a> &nbsp;·&nbsp;
+<a href="https://scholar.google.com/citations?user=PGwRExQAAAAJ&hl=en"><i>Journal of Urban Mobility</i></a> &nbsp;·&nbsp;
+<a href="https://scholar.google.com/citations?user=PGwRExQAAAAJ&hl=en"><i>Scientific Reports</i></a> &nbsp;·&nbsp;
 <a href="https://scholar.google.com/citations?user=PGwRExQAAAAJ&hl=en"><i>Transport Policy</i></a> &nbsp;·&nbsp;
 <a href="https://scholar.google.com/citations?user=PGwRExQAAAAJ&hl=en"><i>Transportation Research Interdisciplinary Perspectives</i></a>
 </p>
 <p align="center"><b>Recently accepted in</b></p>
 <p align="center">
-<a href="https://scholar.google.com/citations?user=PGwRExQAAAAJ&hl=en"><i>Journal of Public Transportation</i></a> &nbsp;·&nbsp;
-<a href="https://scholar.google.com/citations?user=PGwRExQAAAAJ&hl=en"><i>Scientific Reports</i></a> &nbsp;·&nbsp;
-<a href="https://scholar.google.com/citations?user=PGwRExQAAAAJ&hl=en"><i>Journal of Transformative Technologies and Sustainable Development</i></a> &nbsp;·&nbsp;
 <a href="https://scholar.google.com/citations?user=PGwRExQAAAAJ&hl=en"><i>Archives of Computational Methods in Engineering</i></a>
 </p>
 <p align="center"><sub>Published venues refresh weekly from <a href="https://orcid.org/0009-0006-1956-8159">ORCID</a>; accepted venues are generated from the repository's structured publication feed.</sub></p>
@@ -244,10 +243,8 @@ My work spans transportation safety, travel behaviour, intelligent mobility, sus
 <summary><b>Recently accepted articles</b></summary>
 
 <!-- ACCEPTED-PUBLICATIONS:START -->
-1. **Hassan, M.**, Sarkar, P., Islam, M. K., & Rahman, M. M. H. (2026). *Willingness to adopt Mobility as a Service in a pre-deployment context: Evidence from Bangladesh using a dual-method framework*. **Journal of Public Transportation**. Accepted for publication. [DOI](https://doi.org/10.1016/j.jpubtr.2026.100176)
-2. **Hassan, M.**, Turjo, T. D., Islam, M. K., & Rahman, M. M. (2026). *A machine learning and explainable AI framework for long distance travel mode choice: Evidence from Bangladesh*. **Scientific Reports**. Accepted for publication. [DOI](https://doi.org/10.1038/s41598-026-56550-1)
-3. **Hassan, M.**, Paul, A., Parven, A., & Amin, M. B. (2026). *Mobility-as-a-Service for sustainable transportation: A bibliometric and thematic review*. **Journal of Transformative Technologies and Sustainable Development**. Accepted for publication. [DOI](https://doi.org/10.1007/s41314-026-00097-6)
-4. Turjo, T. D., **Hassan, M.**, Islam, M. K., & Haque, M. E. (2026). *Explainable AI in transportation safety and risk assessment: A bibliometric and critical review of emerging trends, applications, open challenges, and future directions*. **Archives of Computational Methods in Engineering**. Accepted for publication.
+1. **Hassan, M.** (2026). *Trustworthy artificial intelligence in transportation systems: A comprehensive survey of foundations, assessment, governance, applications, challenges, and future directions*. **Archives of Computational Methods in Engineering**. Accepted for publication.
+2. Turjo, T. D., **Hassan, M.**, Islam, M. K., & Haque, M. E. (2026). *Explainable AI in transportation safety and risk assessment: A bibliometric and critical review of emerging trends, applications, open challenges, and future directions*. **Archives of Computational Methods in Engineering**. Accepted for publication.
 <!-- ACCEPTED-PUBLICATIONS:END -->
 
 </details>
