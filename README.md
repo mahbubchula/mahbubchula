@@ -5,8 +5,8 @@
 <p align="center">
   <a href="https://scholar.google.com/citations?user=PGwRExQAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google_Scholar-1B3A63?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
   <a href="https://orcid.org/0009-0006-1956-8159"><img src="https://img.shields.io/badge/ORCID-1B3A63?style=flat-square&logo=orcid&logoColor=white" alt="ORCID 0009-0006-1956-8159"></a>
-  <a href="https://www.bdeshi-lab.org/"><img src="https://img.shields.io/badge/B'deshi_Emerging_Research_Lab-F2540F?style=flat-square" alt="B'deshi Emerging Research Lab website"></a>
-  <a href="https://www.linkedin.com/company/bdeshi-lab/"><img src="https://img.shields.io/badge/LinkedIn-1B3A63?style=flat-square&logo=linkedin&logoColor=white" alt="B'deshi Emerging Research Lab on LinkedIn"></a>
+  <a href="https://bdeshilab.github.io/"><img src="https://img.shields.io/badge/B'deshi_Emerging_Research_Lab-F2540F?style=flat-square" alt="B'deshi Emerging Research Lab website"></a>
+  <a href="https://www.linkedin.com/company/103735418/"><img src="https://img.shields.io/badge/LinkedIn-1B3A63?style=flat-square&logo=linkedin&logoColor=white" alt="B'deshi Emerging Research Lab on LinkedIn"></a>
   <a href="https://www.youtube.com/@dailymahbub"><img src="https://img.shields.io/badge/YouTube-1B3A63?style=flat-square&logo=youtube&logoColor=white" alt="YouTube channel"></a>
   <a href="mailto:mahbub.hassan@ieee.org"><img src="https://img.shields.io/badge/mahbub.hassan@ieee.org-1B3A63?style=flat-square&logo=ieee&logoColor=white" alt="Email mahbub.hassan@ieee.org"></a>
 </p>
@@ -14,7 +14,7 @@
 <table>
 <tr>
 <td align="center" width="25%"><strong>M.Eng.</strong><br><sub>Transportation Engineering<br>Chulalongkorn University, full scholarship</sub></td>
-<td align="center" width="25%"><strong>20+</strong><br><sub>undergraduate researchers<br>mentored</sub></td>
+<td align="center" width="25%"><strong>30+</strong><br><sub>students<br>mentored</sub></td>
 <td align="center" width="25%"><strong>31 reviews</strong><br><sub>for 21 journals<br>as invited reviewer</sub></td>
 <td align="center" width="25%"><strong>IEEE</strong><br><sub>Graduate Student<br>Member</sub></td>
 </tr>
@@ -40,7 +40,7 @@
 </td>
 <td width="74%" valign="top">
   <h3>Transportation data for safer and smarter mobility</h3>
-  <p>I am an <b>M.Eng. researcher in Transportation Engineering at Chulalongkorn University</b>, supported by the university's full ASEAN and Non-ASEAN Countries Scholarship, and the founder of <b><a href="https://www.bdeshi-lab.org/">B'deshi Emerging Research Lab</a></b>.</p>
+  <p>I am an <b>M.Eng. researcher in Transportation Engineering at Chulalongkorn University</b>, supported by the university's full ASEAN and Non-ASEAN Countries Scholarship, and the founder of <b><a href="https://bdeshilab.github.io/">B'deshi Emerging Research Lab</a></b>.</p>
   <p>I build reproducible analytical workflows that connect transportation data to decisions, from crash-severity modelling and behavioural analysis to traffic simulation, edge intelligence and policy evaluation. My aim is research that is methodologically rigorous, interpretable, and useful to practitioners and policymakers.</p>
   <p><b>Research direction:</b> human-centred, data-driven transportation safety and intelligent mobility systems, with transparent methods and policy-relevant evidence.</p>
 </td>
@@ -254,6 +254,7 @@ My work spans transportation safety, travel behaviour, intelligent mobility, sus
 
 <!-- Add newly selected published articles immediately below this comment. -->
 
+1. **Hassan, M.**, Ray, S. C., & Choocharukul, K. (2027). *Determinants of shared micromobility adoption in Bangladesh: Evidence from a developing-country context*. **Journal of Urban Mobility**, 11, 100325. [DOI](https://doi.org/10.1016/j.urbmob.2026.100325)
 1. **Hassan, M.**, Turjo, T. D., Islam, M. K., & Rahman, M. M. (2026). *The trapped driver phenomenon: Risky driving intention among professional drivers in Bangladesh*. **Transportation Research Part F**, 122, 103789. [DOI](https://doi.org/10.1016/j.trf.2026.103789)
 2. **Hassan, M.**, Choocharukul, K., Islam, M. A., & Basaruddin, K. S. (2026). *Explainable machine learning for binary casualty prediction: Evidence from New South Wales*. **Results in Engineering**, 112401. [DOI](https://doi.org/10.1016/j.rineng.2026.112401)
 3. **Hassan, M.**, Turjo, T. D., Rambe, A. H., et al. (2026). *A comprehensive survey of adaptive traffic signal control: Methods, applications, challenges, and future research*. **Archives of Computational Methods in Engineering**. [DOI](https://doi.org/10.1007/s11831-026-10574-y)
@@ -300,7 +301,7 @@ My work spans transportation safety, travel behaviour, intelligent mobility, sus
 <table>
 <tr>
 <td width="38%" align="center" valign="middle">
-  <a href="https://www.bdeshi-lab.org/">
+  <a href="https://bdeshilab.github.io/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/lab-logo-dark.png">
       <img src="assets/lab-logo-light.png" width="300" alt="B'deshi Emerging Research Lab: AI, mobility, transportation">
@@ -313,7 +314,7 @@ My work spans transportation safety, travel behaviour, intelligent mobility, sus
 
 An international transportation research group that trains undergraduate students to become researchers who solve real-world problems. I have mentored **20+ undergraduate researchers** in research design, analysis and scholarly publication.
 
-[Website](https://www.bdeshi-lab.org/) · [LinkedIn](https://www.linkedin.com/company/bdeshi-lab/)
+[Website](https://bdeshilab.github.io/) · [LinkedIn](https://www.linkedin.com/company/103735418/)
 
 </td>
 </tr>
@@ -352,7 +353,7 @@ I welcome research conversations and collaboration in road safety, driver behavi
 <p align="center">
   <a href="mailto:mahbub.hassan@ieee.org"><img src="https://img.shields.io/badge/Email-mahbub.hassan@ieee.org-F2540F?style=for-the-badge&labelColor=0B2545" alt="Email mahbub.hassan@ieee.org"></a>
   <a href="https://scholar.google.com/citations?user=PGwRExQAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google_Scholar-Publications-1B3A63?style=for-the-badge&labelColor=0B2545&logo=googlescholar&logoColor=white" alt="Google Scholar publications"></a>
-  <a href="https://www.bdeshi-lab.org/"><img src="https://img.shields.io/badge/B'deshi_Lab-Website-1B3A63?style=for-the-badge&labelColor=0B2545" alt="B'deshi Emerging Research Lab website"></a>
+  <a href="https://bdeshilab.github.io/"><img src="https://img.shields.io/badge/B'deshi_Lab-Website-1B3A63?style=for-the-badge&labelColor=0B2545" alt="B'deshi Emerging Research Lab website"></a>
 </p>
 
 <p align="center"><sub>Bangkok, Thailand · Transportation Engineering, Chulalongkorn University</sub></p>
