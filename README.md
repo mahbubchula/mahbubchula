@@ -140,14 +140,12 @@ Selected work is below. The complete record is on [Google Scholar](https://schol
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/r/r-original.svg" width="34" height="34" alt="r">&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matlab/matlab-original.svg" width="34" height="34" alt="matlab">&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" width="34" height="34" alt="pytorch">&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="34" height="34" alt="scikitlearn">&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="34" height="34" alt="pandas">&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="34" height="34" alt="numpy">&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" width="34" height="34" alt="jupyter">&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="34" height="34" alt="git">&nbsp;&nbsp;
 </p>
 
-SUMO, VISSIM, MATSim, CARLA and SIDRA for simulation. SmartPLS 4, SPSS and fsQCA for survey research. SHAP, LIME, XGBoost and LightGBM for explainable models. QGIS and LaTeX for maps and writing.
+SUMO, VISSIM, MATSim, CARLA and SIDRA for simulation. SmartPLS 4, SPSS and fsQCA for survey research. scikit-learn, XGBoost, LightGBM, SHAP and LIME for explainable models. QGIS and LaTeX for maps and writing.
 
 ## Service and recognition
 
