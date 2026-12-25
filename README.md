@@ -176,3 +176,7 @@ SUMO, VISSIM, MATSim, CARLA and SIDRA for simulation. SmartPLS 4, SPSS and fsQCA
 I welcome collaboration on road safety, travel behaviour and intelligent mobility. Write to **[mahbub.hassan@ieee.org](mailto:mahbub.hassan@ieee.org)**.
 
 <a href="https://github.com/bdeshilab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lab-logo-dark.png"><img src="assets/lab-logo-light.png" width="260" alt="B'deshi Emerging Research Lab"></picture></a>
+
+## Copyright and permission
+
+© 2026 Mahbub Hassan. All rights reserved. Please do not copy, change or share the text, figures or graphics on this page without my written permission. Each repository follows its own license file. If a repository has no license file, all rights are reserved. Published articles follow the license of their journal. To ask for permission, write to [mahbub.hassan@ieee.org](mailto:mahbub.hassan@ieee.org).
