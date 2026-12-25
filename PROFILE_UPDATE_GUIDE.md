@@ -36,6 +36,10 @@ The numbers are plain text in `assets/stats-light.svg` and `assets/stats-dark.sv
 
 Add one line to the right group under **Open courses** or **All repositories by topic**.
 
+## Research highlights
+
+The tiles are in `assets/figures/` (900 x 760 px). Each tile links to the full figure on the personal website. To change one, replace the tile file and its link in `README.md`.
+
 ## Graphics
 
 Each graphic has a light and a dark version, for example `assets/banner-light.svg` and `assets/banner-dark.svg`. Replace both files and keep the same names.

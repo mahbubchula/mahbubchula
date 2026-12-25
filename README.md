@@ -21,6 +21,23 @@ I study how people travel and how to keep them safe. I am an M.Eng. researcher i
 - **Sustainable mobility.** Electric vehicles, vehicle to grid, Mobility as a Service and emissions policy.
 - **Explainable AI and language models.** Models that show their reasons, and careful use of LLMs in transport research.
 
+## Research highlights
+
+Figures from recent studies. Click any figure to see it in full size.
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/mahbubchula/mahbub/main/assets/images/research/showcase/figure-01.webp"><img src="assets/figures/figure-01.webp" width="48%" alt="Micromobility crashes across France, by département, 2020 to 2025"></a>
+  <a href="https://raw.githubusercontent.com/mahbubchula/mahbub/main/assets/images/research/showcase/figure-02.webp"><img src="assets/figures/figure-02.webp" width="48%" alt="What drives crash severity: SHAP importance, ranking stability, age and speed limit"></a>
+  <a href="https://raw.githubusercontent.com/mahbubchula/mahbub/main/assets/images/research/showcase/figure-03.webp"><img src="assets/figures/figure-03.webp" width="48%" alt="E-assist bicycles in Japan: share of riders, deaths and spatial clustering"></a>
+  <a href="https://raw.githubusercontent.com/mahbubchula/mahbub/main/assets/images/research/showcase/figure-04.webp"><img src="assets/figures/figure-04.webp" width="48%" alt="Fatality risk of e-assist riders: adjusted risks and robustness checks"></a>
+  <a href="https://raw.githubusercontent.com/mahbubchula/mahbub/main/assets/images/research/showcase/figure-05.webp"><img src="assets/figures/figure-05.webp" width="48%" alt="Validating the fatality model: discrimination, calibration and decision curve"></a>
+  <a href="https://raw.githubusercontent.com/mahbubchula/mahbub/main/assets/images/research/showcase/figure-06.webp"><img src="assets/figures/figure-06.webp" width="48%" alt="What moves adoption of AI agents: effects of data access and a personal agent"></a>
+  <a href="https://raw.githubusercontent.com/mahbubchula/mahbub/main/assets/images/research/showcase/figure-07.webp"><img src="assets/figures/figure-07.webp" width="48%" alt="Roadmap for agentic travel simulation: eight testable hypotheses"></a>
+  <a href="https://raw.githubusercontent.com/mahbubchula/mahbub/main/assets/images/research/showcase/figure-08.webp"><img src="assets/figures/figure-08.webp" width="48%" alt="Two round survey in seven cities of Bangladesh, August 2025 to April 2026"></a>
+  <a href="https://raw.githubusercontent.com/mahbubchula/mahbub/main/assets/images/research/showcase/figure-09.webp"><img src="assets/figures/figure-09.webp" width="48%" alt="Explaining individual predictions with SHAP decision paths and a heatmap"></a>
+  <a href="https://raw.githubusercontent.com/mahbubchula/mahbub/main/assets/images/research/showcase/figure-10.webp"><img src="assets/figures/figure-10.webp" width="48%" alt="SHAP dependence, interactions and subgroups"></a>
+</p>
+
 ## Research software
 
 <p align="center">
