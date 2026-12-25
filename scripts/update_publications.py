@@ -1,4 +1,4 @@
-"""Refresh the publication venue list from ORCID and accepted-paper metadata."""
+"""Refresh the journal list from ORCID and the accepted articles from the data file."""
 
 from __future__ import annotations
 
@@ -14,12 +14,12 @@ README = ROOT / "README.md"
 ACCEPTED_DATA = ROOT / "data" / "accepted_publications.json"
 ORCID_ID = "0009-0006-1956-8159"
 ORCID_WORKS_URL = f"https://pub.orcid.org/v3.0/{ORCID_ID}/works"
-SCHOLAR_URL = "https://scholar.google.com/citations?user=PGwRExQAAAAJ&hl=en"
 
 VENUE_START = "<!-- PUBLICATION-VENUES:START -->"
 VENUE_END = "<!-- PUBLICATION-VENUES:END -->"
 ACCEPTED_START = "<!-- ACCEPTED-PUBLICATIONS:START -->"
 ACCEPTED_END = "<!-- ACCEPTED-PUBLICATIONS:END -->"
+
 
 def replace_block(text: str, start: str, end: str, content: str) -> str:
     """Replace content between a unique pair of README markers."""
@@ -28,11 +28,6 @@ def replace_block(text: str, start: str, end: str, content: str) -> str:
     before, remainder = text.split(start, 1)
     _, after = remainder.split(end, 1)
     return f"{before}{start}\n{content.rstrip()}\n{end}{after}"
-
-
-def venue(name: str, link: str) -> str:
-    """A venue name as an italic link; plain text keeps the profile calm in both themes."""
-    return f'<a href="{link}"><i>{html.escape(name)}</i></a>'
 
 
 def orcid_journals() -> Counter[str]:
@@ -73,33 +68,10 @@ def load_accepted() -> list[dict[str, object]]:
     return records
 
 
-def render_venues(published: Counter[str], accepted: list[dict[str, object]]) -> str:
-    separator = " &nbsp;·&nbsp;\n"
-    published_names = [
-        venue(name, SCHOLAR_URL)
-        for name, _ in sorted(published.items(), key=lambda item: (-item[1], item[0].casefold()))
-    ]
-    accepted_names = [
-        venue(name, SCHOLAR_URL)
-        for name in dict.fromkeys(str(item["journal"]) for item in accepted)
-    ]
-    return "\n".join(
-        [
-            f'<p align="center"><b>Published in {len(published_names)} journals</b></p>',
-            '<p align="center">',
-            separator.join(published_names),
-            "</p>",
-            '<p align="center"><b>Recently accepted in</b></p>',
-            '<p align="center">',
-            separator.join(accepted_names),
-            "</p>",
-            (
-                '<p align="center"><sub>Published venues refresh weekly from '
-                f'<a href="https://orcid.org/{ORCID_ID}">ORCID</a>; accepted venues '
-                "are generated from the repository's structured publication feed.</sub></p>"
-            ),
-        ]
-    )
+def render_venues(published: Counter[str]) -> str:
+    """Journal names in italics, most frequent first."""
+    names = sorted(published.items(), key=lambda item: (-item[1], item[0].casefold()))
+    return " · ".join(f"*{html.escape(name, quote=False)}*" for name, _ in names)
 
 
 def render_accepted(records: list[dict[str, object]]) -> str:
@@ -119,13 +91,10 @@ def main() -> None:
     accepted = load_accepted()
     published = orcid_journals()
     text = README.read_text()
-    text = replace_block(text, VENUE_START, VENUE_END, render_venues(published, accepted))
+    text = replace_block(text, VENUE_START, VENUE_END, render_venues(published))
     text = replace_block(text, ACCEPTED_START, ACCEPTED_END, render_accepted(accepted))
     README.write_text(text)
-    print(
-        f"Updated {len(published)} published journal venues and "
-        f"{len({str(item['journal']) for item in accepted})} accepted venues."
-    )
+    print(f"Updated {len(published)} published journal venues and {len(accepted)} accepted articles.")
 
 
 if __name__ == "__main__":
